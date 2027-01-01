@@ -2,12 +2,12 @@
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<url>
 		<loc>https://outamongstthestarsmovie.com/</loc>
-		<lastmod>2026-12-29T13:02:17+00:00</lastmod>
+		<lastmod>2027-01-01T01:21:06+00:00</lastmod>
 		<image:image>
 			<image:loc>https://outamongstthestarsmovie.com/wp-content/uploads/2026/12/Out-Amongst-The-Stars-Poster_1012v2-2-691x1024.jpg</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://outamongstthestarsmovie.com/wp-content/uploads/2026/12/2026-12-05-Newsletter-image-with-drop-shadow.jpg</image:loc>
+			<image:loc>https://outamongstthestarsmovie.com/wp-content/uploads/2026/12/Newsletter-angled-image-for-Website-update-JPEG-ver3.jpg</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>https://outamongstthestarsmovie.com/wp-content/uploads/2026/12/CASTING-kyle-head-p6rNTdAPbuk-unsplash-1-1024x683.jpg</image:loc>
@@ -16,35 +16,67 @@
 			<image:loc>https://outamongstthestarsmovie.com/wp-content/uploads/2026/12/Crew-pexels-kyleloftusstudios-5642756-1024x683.jpg</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://outamongstthestarsmovie.com/wp-content/uploads/2026/12/Andormeda-JPG-1-1024x819.jpg</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc>https://outamongstthestarsmovie.com/can-you-help-us/</loc>
-		<lastmod>2026-12-29T00:43:59+00:00</lastmod>
-		<image:image>
-			<image:loc>https://outamongstthestarsmovie.com/wp-content/uploads/2026/12/Props-list-Janaury-2027-update-Artwork.jpg</image:loc>
+			<image:loc>https://outamongstthestarsmovie.com/wp-content/uploads/2026/12/Black-and-white-UFO.jpg</image:loc>
 		</image:image>
 	</url>
 	<url>
 		<loc>https://outamongstthestarsmovie.com/meet-the-film-makers/</loc>
-		<lastmod>2026-12-27T23:52:41+00:00</lastmod>
+		<lastmod>2027-01-01T01:19:25+00:00</lastmod>
 		<image:image>
 			<image:loc>https://outamongstthestarsmovie.com/wp-content/uploads/2026/12/Connor-Brown-Sound-Design-photo-2-2-scaled-1-772x1024.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://outamongstthestarsmovie.com/wp-content/uploads/2026/12/Connor-Brown-Sound-Design-803x1024.jpg</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>https://outamongstthestarsmovie.com/wp-content/uploads/2026/12/Elliot-4-Producer-1-493x1024.jpg</image:loc>
 		</image:image>
 		<image:image>
+			<image:loc>https://outamongstthestarsmovie.com/wp-content/uploads/2026/12/Elliot-Producer-3-730x1024.jpg</image:loc>
+		</image:image>
+		<image:image>
 			<image:loc>https://outamongstthestarsmovie.com/wp-content/uploads/2026/12/Bri-Miller-Casting-2-2-631x1024.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://outamongstthestarsmovie.com/wp-content/uploads/2026/12/Bri-Miller-Casting-3-1-576x1024.jpg</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>https://outamongstthestarsmovie.com/wp-content/uploads/2026/12/KD-Barker-Fun-blurred-JPG-1024x768-2-edited-1.jpg</image:loc>
 		</image:image>
+		<image:image>
+			<image:loc>https://outamongstthestarsmovie.com/wp-content/uploads/2026/12/Headshot-Kenneth-1024x648-1-1.jpg</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://outamongstthestarsmovie.com/film-investors/</loc>
+		<lastmod>2027-01-01T01:14:20+00:00</lastmod>
+		<image:image>
+			<image:loc>https://outamongstthestarsmovie.com/wp-content/uploads/2026/12/Film-premiere-Screenshot-2026-12-30-210852-1.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://outamongstthestarsmovie.com/wp-content/uploads/2026/12/Investors-pexels-alphatradezone-5784808.jpg</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://outamongstthestarsmovie.com/first-look/</loc>
+		<lastmod>2027-01-01T00:51:21+00:00</lastmod>
+		<image:image>
+			<image:loc>https://outamongstthestarsmovie.com/wp-content/uploads/2027/01/UFO-Screenshot-2027-01-01-001125.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://outamongstthestarsmovie.com/wp-content/uploads/2027/01/ufo-thedigitalartist-ai-generated-8481633_1920-1024x768.jpg</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://outamongstthestarsmovie.com/can-you-help-us/</loc>
+		<lastmod>2026-12-30T16:34:40+00:00</lastmod>
+		<image:image>
+			<image:loc>https://outamongstthestarsmovie.com/wp-content/uploads/2026/12/Props-list-Janaury-2027-update-Artwork.jpg</image:loc>
+		</image:image>
 	</url>
 	<url>
 		<loc>https://outamongstthestarsmovie.com/crew-call/</loc>
-		<lastmod>2026-12-17T14:11:24+00:00</lastmod>
+		<lastmod>2026-12-30T12:25:45+00:00</lastmod>
 		<image:image>
 			<image:loc>https://outamongstthestarsmovie.com/wp-content/uploads/2026/12/crew-page-pexels-UPLOAD-marcioskull-33919354-1024x576.jpg</image:loc>
 		</image:image>

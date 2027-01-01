@@ -11,10 +11,10 @@
 			<head>
 				<xsl:choose>
 					<xsl:when test="kml:kml">
-						<title>Locations Sitemap - Out Amongst The Stars Website</title>
+						<title>Locations Sitemap - Home</title>
 					</xsl:when>
 					<xsl:otherwise>
-						<title>XML Sitemap - Out Amongst The Stars Website</title>
+						<title>XML Sitemap - Home</title>
 					</xsl:otherwise>
 				</xsl:choose>
 				<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
